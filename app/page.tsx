@@ -9,7 +9,7 @@ import {
 
 type Project = {
   title: string;
-  category: "Video Editing" |
+  category: "Video Editing" |"Graphic designer ";
   type: string;
   description: string;
   visual: string;
