@@ -146,7 +146,7 @@ export default function Home() {
     }
 
     // Replace this placeholder with your real email address before publishing.
-    const destination = "your-email@example.com";
+    const destination = "akh.sandilya19@gmail.com";
     const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
 
     window.location.href = `mailto:${destination}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
