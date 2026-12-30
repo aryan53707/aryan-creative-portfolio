@@ -116,10 +116,9 @@ export default function Home() {
     window.location.href = `mailto:${destination}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setFormSent(true);
     event.currentTarget.reset();
-  }
+   }
  }
-  
-return (
+  return (
     <main>
       <div className="ambient ambient-a" />
       <div className="ambient ambient-b" />
