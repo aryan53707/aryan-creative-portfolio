@@ -192,8 +192,7 @@ export default function Home() {
             <h2>Good visuals don&apos;t just look good. They <span className="gradient-text">make you feel.</span></h2>
           </div>
           <div className="about-copy">
-            <p>I&apos;m Aryan Shandilya, a creative professional exploring the space between video editing and graphic design. I enjoy shaping raw ideas into polished visual experiences — from a cinematic cut to a carefully composed design.</p>
-            <p>My approach is simple: understand the story, respect the details and create work with purpose. This portfolio is a growing collection of my creative practice.</p>
+            <p I'm Aryan Shandilya, a passionate Video Editor who loves turning raw footage into engaging visual stories. I specialize in cinematic video editing, reels and short-form content, documentary storytelling, and podcast editing. I focus on smooth transitions, sound design, and attention to detail to create videos that connect with audiences. I work with Premiere Pro, Final Cut Pro, VN Editor, and CapCut to bring ideas to life.</p>
             <a className="text-link" href="#contact">Have an idea? Let&apos;s talk <ArrowUpRight size={16} /></a>
           </div>
         </div>
