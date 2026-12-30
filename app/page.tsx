@@ -127,7 +127,6 @@ export default function Home() {
   event.currentTarget.reset();
    }
   return (
-    <main>
       <div className="ambient ambient-a" />
       <div className="ambient ambient-b" />
       <div className="ambient ambient-c" />
