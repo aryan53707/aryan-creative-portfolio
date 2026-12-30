@@ -97,7 +97,7 @@ export default function Home() {
 
   const filteredProjects = useMemo(
     () => activeFilter === "All Work" ? projects : projects.filter((p) => p.category === activeFilter),
-    [afunctionctiveFilter]
+    [activeFilter]
   );
   function handleContact(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -197,7 +197,9 @@ export default function Home() {
             <h2>Good visuals don&apos;t just look good. They <span className="gradient-text">make you feel.</span></h2>
           </div>
           <div className="about-copy">
-            <p I'm Aryan Shandilya, a passionate Video Editor who loves turning raw footage into engaging visual stories. I specialize in cinematic video editing, reels and short-form content, documentary storytelling, and podcast editing. I focus on smooth transitions, sound design, and attention to detail to create videos that connect with audiences. I work with Premiere Pro, Final Cut Pro, VN Editor, and CapCut to bring ideas to life.</p>
+            <p 
+              I'm Aryan Shandilya, a passionate Video Editor who loves turning raw footage into engaging visual stories. I specialize in cinematic video editing, reels and short-form content, documentary storytelling, and podcast editing. I focus on smooth transitions, sound design, and attention to detail to create videos that connect with audiences. I work with Premiere Pro, Final Cut Pro, VN Editor, and CapCut to bring ideas to life.
+          </p>
             <a className="text-link" href="#contact">Have an idea? Let&apos;s talk <ArrowUpRight size={16} /></a>
           </div>
         </div>
