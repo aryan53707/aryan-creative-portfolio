@@ -117,8 +117,7 @@ export default function Home() {
     setFormSent(true);
     event.currentTarget.reset();
    }
- 
-  return (
+ return (
     <main>
       <div className="ambient ambient-a" />
       <div className="ambient ambient-b" />
