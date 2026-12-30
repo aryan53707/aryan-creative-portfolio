@@ -99,34 +99,32 @@ export default function Home() {
     () => activeFilter === "All Work" ? projects : projects.filter((p) => p.category === activeFilter),
     [afunctionctiveFilter]
   );
+  function handleContact(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const name = String(form.get("name") || "").trim();
+    const email = String(form.get("email") || "").trim();
+    const subject = String(form.get("subject") || "").trim();
+    const message = String(form.get("message") || "").trim();
 
-   function handleContact(event: React.FormEvent<HTMLFormElement>) {
-  event.preventDefault();
+    if (
+      !name || 
+      !email || 
+      !subject || 
+      !message || 
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
 
-  const form = new FormData(event.currentTarget);
-  const name = String(form.get("name") || "").trim();
-  const email = String(form.get("email") || "").trim();
-  const subject = String(form.get("subject") || "").trim();
-  const message = String(form.get("message") || "").trim();
-
-  if (
-    !name ||
-    !email ||
-    !subject ||
-    !message ||
-    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
-  ) {
-    return;
+    // Replace this placeholder with your real email address before publishing.
+    const destination = "your-email@example.com";
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    window.location.href = `mailto:${destination}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setFormSent(true);
+    event.currentTarget.reset();
   }
 
-  const destination = "your-email@example.com";
-  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-
-  window.location.href = `mailto:${destination}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  setFormSent(true);
-  event.currentTarget.reset();
-   }
   return (
+    <main>
+   
       <div className="ambient ambient-a" />
       <div className="ambient ambient-b" />
       <div className="ambient ambient-c" />
