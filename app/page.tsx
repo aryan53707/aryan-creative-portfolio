@@ -24,7 +24,7 @@ import {
 
 type Project = {
   title: string;
-  category: "Video Editing" | "Graphic Design";
+  category: "Video Editing";
   type: string;
   description: string;
   visual: string;
